@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "880531908871",
+    "project_id": "employee-daffa-2327240130",
+    "storage_bucket": "employee-daffa-2327240130.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880531908871:android:ddbe1bed144b09a34abda2",
+        "android_client_info": {
+          "package_name": "com.example.employee_daffa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNqNfO8_oGEYq_b3TuNhmTcyy0XUV1rRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
